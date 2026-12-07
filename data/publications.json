@@ -526,6 +526,30 @@
       "titleHtml": "Domestic Conference Papers",
       "items": [
         {
+          "id": "implicit-personal-information-inference-kiisc-2026",
+          "titleHtml": "Threat Analysis of Implicit Personal Information Inference in Large Language Models",
+          "authorsHtml": "M. Park, C. Lee, <strong>S. Park</strong>, W. Lee, and D. Choi",
+          "venueHtml": "Korea Institute of Information Security & Cryptology Chungcheong Branch Conference, 2026.",
+          "year": "2026",
+          "badge": "ETRI President's Award",
+          "thumbnail": "",
+          "thumbnailAlt": "",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "ai-ml-framework-vulnerability-pathways-kiisc-2026",
+          "titleHtml": "Analysis of Vulnerability Attack Pathways in AI/ML Frameworks Based on Public CVEs and a Lightweight LLM Prompting-Based Bug Hunting Methodology",
+          "authorsHtml": "S. J. Ryu, <strong>S. Park</strong>, T. Ok, and D. Choi",
+          "venueHtml": "Korea Institute of Information Security & Cryptology Summer Conference, 2026.",
+          "year": "2026",
+          "badge": "NSR Director's Award",
+          "thumbnail": "",
+          "thumbnailAlt": "",
+          "links": [],
+          "featured": false
+        },
+        {
           "id": "loan-review-performance-experiments-using-a-multi-layer-perceptron-2017",
           "titleHtml": "Loan-Review Performance Experiments Using a Multi-Layer Perceptron",
           "authorsHtml": "<strong>S. Park</strong> and D. Choi",
