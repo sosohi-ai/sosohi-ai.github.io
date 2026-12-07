@@ -544,6 +544,83 @@
       "titleHtml": "Patent",
       "items": [
         {
+          "id": "patent-10-3040882",
+          "titleHtml": "Adversarial Image Detection System Using Similarity Differences Between Image and Classified Label",
+          "authorsHtml": "D. Choi, <strong>S. Park</strong>, and G. Ryu",
+          "venueHtml": "Korean Patent 10-3040882, registered October 27, 2026.",
+          "year": "2026",
+          "badge": "Korean Patent",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Adversarial Image Detection System Using Similarity Differences Between Image and Classified Label",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-10-2985142",
+          "titleHtml": "Apparatus for Detecting Adversarial Examples Based on Symbolic Representation of Images and Method Thereof, and Computer Readable Recording Medium for Executing the Same Method",
+          "authorsHtml": "D. Choi and <strong>S. Park</strong>",
+          "venueHtml": "Korean Patent 10-2985142, registered June 26, 2026.",
+          "year": "2026",
+          "badge": "Korean Patent",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Apparatus for Detecting Adversarial Examples Based on Symbolic Representation of Images and Method Thereof, and Computer Readable Recording Medium for Executing the Same Method",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-19-180-119",
+          "titleHtml": "Adversarial Image Detection System Using Similarity Differences Between Image and Classified Label",
+          "authorsHtml": "D. Choi, <strong>S. Park</strong>, and G. Ryu",
+          "venueHtml": "U.S. Patent Application 19/180,119, notice of Allowance dated August 24, 2026.",
+          "year": "2026",
+          "badge": "U.S. Notice of Allowance",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Adversarial Image Detection System Using Similarity Differences Between Image and Classified Label",
+          "links": [
+            {
+              "label": "Published application",
+              "url": "https://patents.justia.com/patent/20260320180"
+            }
+          ],
+          "featured": false
+        },
+        {
+          "id": "patent-19-864-174",
+          "titleHtml": "Method and Apparatus for Detecting Adversarial Attack",
+          "authorsHtml": "D. Choi, G. Kim, and <strong>S. Park</strong>",
+          "venueHtml": "U.S. Patent Application 19/864,174, 2026.",
+          "year": "2026",
+          "badge": "U.S. Patent Application",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Method and Apparatus for Detecting Adversarial Attack",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-10-2026-0186443",
+          "titleHtml": "Method and Apparatus for Training Trigger Generation Model for Artificial Intelligence Model",
+          "authorsHtml": "D. Choi, Seonggyu Park, and <strong>S. Park</strong>",
+          "venueHtml": "Korean Patent Application 10-2026-0186443, 2026.",
+          "year": "2026",
+          "badge": "Korean Patent Application",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Method and Apparatus for Training Trigger Generation Model for Artificial Intelligence Model",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-10-2026-0141478",
+          "titleHtml": "Voice Protection Apparatus and Method for Preventing Voice Cloning",
+          "authorsHtml": "D. Choi, S. Kim, and <strong>S. Park</strong>",
+          "venueHtml": "Korean Patent Application 10-2026-0141478, 2026.",
+          "year": "2026",
+          "badge": "Korean Patent Application",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Voice Protection Apparatus and Method for Preventing Voice Cloning",
+          "links": [],
+          "featured": false
+        },
+        {
           "id": "electronic-apparatus-method-and-recording-medium-for-generating-an-adver-2026",
           "titleHtml": "Electronic Apparatus, Method, and Recording Medium for Generating an Adversarial Patch",
           "authorsHtml": "D. Choi, H. Na, W. Lee, S. Roh, and <strong>S. Park</strong>",
@@ -552,6 +629,42 @@
           "badge": "U.S. Patent Application",
           "thumbnail": "",
           "thumbnailAlt": "First page of Electronic Apparatus, Method, and Recording Medium for Generating an Adversarial Patch",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-19-420-941",
+          "titleHtml": "Apparatus and Method for Defending Human Detection Model Against Adversarial Patch Attacks",
+          "authorsHtml": "D. Choi, <strong>S. Park</strong>, and H. Jeong",
+          "venueHtml": "U.S. Patent Application 19/420,941, 2025.",
+          "year": "2025",
+          "badge": "U.S. Patent Application",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Apparatus and Method for Defending Human Detection Model Against Adversarial Patch Attacks",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-10-2025-0165782",
+          "titleHtml": "Method and Apparatus for Detecting Adversarial Attack",
+          "authorsHtml": "D. Choi, G. Kim, and <strong>S. Park</strong>",
+          "venueHtml": "Korean Patent Application 10-2025-0165782, 2025.",
+          "year": "2025",
+          "badge": "Korean Patent Application",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Method and Apparatus for Detecting Adversarial Attack",
+          "links": [],
+          "featured": false
+        },
+        {
+          "id": "patent-10-2024-0188803",
+          "titleHtml": "Apparatus and Method for Defending Adversarial Attack",
+          "authorsHtml": "D. Choi, <strong>S. Park</strong>, and H. Jeong",
+          "venueHtml": "Korean Patent Application 10-2024-0188803, 2024.",
+          "year": "2024",
+          "badge": "Korean Patent Application",
+          "thumbnail": "",
+          "thumbnailAlt": "First page of Apparatus and Method for Defending Adversarial Attack",
           "links": [],
           "featured": false
         }
